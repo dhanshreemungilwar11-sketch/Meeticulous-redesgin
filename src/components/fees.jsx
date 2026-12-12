@@ -99,7 +99,8 @@ export function PayoutCalculator({ initialPrice = 1000, showKind = false, showVo
 
   const monthly = price * bookings;
   const proBetter = kind === 'appointment' ? monthly > breakEven('monthly') : true;
-  const monthlySaving = (starter.payout - pro.payout) * -bookings - RULES.proMonthly;
+  // Extra money Pro leaves you each month, minus Pro's ₹199 subscription.
+  const monthlySaving = (pro.payout - starter.payout) * bookings - RULES.proMonthly;
 
   const messages = [];
   if (price > 0 && price < RULES.minPaidPrice) messages.push({ tone: 'warning', text: `Paid services start at ₹${RULES.minPaidPrice}. Set ₹0 for a free session or ₹${RULES.minPaidPrice}+ for a paid one.` });
