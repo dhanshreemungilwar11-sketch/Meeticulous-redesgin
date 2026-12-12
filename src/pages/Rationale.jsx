@@ -50,6 +50,7 @@ export default function Rationale() {
     <div className="container-page py-12 sm:py-16">
       <SectionHeading eyebrow="Design rationale" title="What I found, who it’s for, and what I changed."
         lead="Five lines per page, as asked. The full audit is below if you want the detail." />
+      <Link to="/before-after" className="mt-5 inline-flex items-center gap-1.5 text-[15px] font-semibold text-maroon-700 underline decoration-2 underline-offset-4">See every change side by side <Icon name="arrow" className="h-4 w-4" /></Link>
 
       <div className="mt-10 grid gap-6 lg:grid-cols-2">
         {PAGES.map((p) => (

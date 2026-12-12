@@ -8,6 +8,7 @@ import Payments from './pages/Payments';
 import HostFees from './pages/HostFees';
 import Components from './pages/Components';
 import Rationale from './pages/Rationale';
+import Compare from './pages/Compare';
 
 const TITLES = {
   '/': 'Meeticulous redesign: Payments + Host Fees',
@@ -15,6 +16,7 @@ const TITLES = {
   '/host-fees': 'Host Fee & Payment Schedule | Meeticulous',
   '/components': 'Component breakdown | Meeticulous redesign',
   '/rationale': 'Design rationale | Meeticulous redesign',
+  '/before-after': 'Before and after | Meeticulous redesign',
 };
 
 function Shell() {
@@ -34,6 +36,7 @@ function Shell() {
           <Route path="/host-fees" element={<HostFees />} />
           <Route path="/components" element={<Components />} />
           <Route path="/rationale" element={<Rationale />} />
+          <Route path="/before-after" element={<Compare />} />
           <Route path="*" element={<Home />} />
         </Routes>
       </main>

@@ -6,6 +6,7 @@ const ITEMS = [
   ['/features/payments', 'Category 1', 'Feature: Payments', 'Component-driven redesign: honest timing, receipts that add up, a plan-recommending calculator.'],
   ['/host-fees', 'Category 2', 'Host Fee Schedule', 'Designed from scratch: plain-language fees, live payout calculator, tax and cancellations made clear.'],
   ['/components', 'Deliverable', 'Component breakdown', 'Every reusable component with its variants and states.'],
+  ['/before-after', 'Thinking', 'Before → after', 'The live pages next to the redesign, with every change numbered and explained.'],
   ['/rationale', 'Deliverable', 'Design rationale', 'Five lines per page, plus the full audit of the live pages.'],
 ];
 

@@ -17,6 +17,7 @@ export function ReviewBar() {
     ['/features/payments', 'Payments'],
     ['/host-fees', 'Host Fees'],
     ['/components', 'Components'],
+    ['/before-after', 'Before / After'],
     ['/rationale', 'Rationale'],
   ];
   return (

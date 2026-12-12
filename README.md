@@ -7,6 +7,7 @@ Design assignment for the **Full Stack Engineer Internship** at Meeticulous.
 | Feature: Payments | 1 · component-driven redesign | `/features/payments` | https://meeticulous.com/features/payments |
 | Host Fee Schedule | 2 · designed from scratch | `/host-fees` | https://meeticulous.com/host-fees |
 | Component breakdown | deliverable | `/components` | |
+| Before → after (live vs redesign, annotated) | thinking | `/before-after` | |
 | Design rationale + full audit | deliverable | `/rationale` | |
 
 Check every page at **375px** and **1280px**.
