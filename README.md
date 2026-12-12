@@ -68,6 +68,8 @@ npm run dev      # http://localhost:5173
 npm run build    # outputs dist/
 ```
 
-## Deploy (Vercel)
+## Deploy
 
-Import the repo at vercel.com/new. Vite is auto-detected. `vercel.json` rewrites all routes to `index.html` so deep links like `/host-fees` work.
+**Netlify:** build command `npm run build`, publish directory `dist`. `public/_redirects` sends every route to `index.html`, so deep links like `/host-fees` work.
+
+**Vercel:** import the repo; Vite is auto-detected. `vercel.json` does the same rewrite.
