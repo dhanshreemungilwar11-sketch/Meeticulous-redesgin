@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+  body { @apply bg-cream text-ink font-sans antialiased; }
+  h1, h2, .font-display { font-optical-sizing: auto; }
+  :focus-visible { outline: none; box-shadow: 0 0 0 2px #FBF5F3, 0 0 0 5px #E0506F; border-radius: 8px; }
+  ::selection { background: #FFC9D3; color: #2B0A14; }
+  [id] { scroll-margin-top: 88px; }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; }
+  }
+}
+
+@layer components {
+  .container-page { @apply mx-auto w-full max-w-page px-5 sm:px-8; }
+  .num { font-variant-numeric: tabular-nums; }
+}
+
+/* Range slider: brand thumb, visible focus, filled track via --fill */
+input[type='range'].mt-range { -webkit-appearance: none; appearance: none; height: 8px; border-radius: 999px;
+  background: linear-gradient(to right, #960D32 0 var(--fill, 50%), #EBDCD9 var(--fill, 50%) 100%); }
+input[type='range'].mt-range::-webkit-slider-thumb { -webkit-appearance: none; width: 28px; height: 28px; border-radius: 999px;
+  background: #fff; border: 3px solid #2B0A14; box-shadow: 2px 2px 0 #2B0A14; cursor: grab; }
+input[type='range'].mt-range::-moz-range-thumb { width: 24px; height: 24px; border-radius: 999px; background: #fff;
+  border: 3px solid #2B0A14; box-shadow: 2px 2px 0 #2B0A14; cursor: grab; }
+input[type='range'].mt-range:focus-visible { box-shadow: 0 0 0 2px #FBF5F3, 0 0 0 5px #E0506F; }
